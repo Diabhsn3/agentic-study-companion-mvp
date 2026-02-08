@@ -1,0 +1,16 @@
+Sample Syllabus: Machine Learning Foundations
+
+Course Overview
+- Supervised learning (linear/logistic regression, trees)
+- Unsupervised learning (clustering, dimensionality reduction)
+- Model evaluation (cross-validation, bias-variance)
+- Optimization basics (gradient descent, regularization)
+
+Assessment Style
+- Mix of short-answer and derivation questions
+- Emphasis on reasoning over memorization
+- Time pressure is moderate
+
+Policies
+- Show work for derivations
+- Partial credit for correct setup
